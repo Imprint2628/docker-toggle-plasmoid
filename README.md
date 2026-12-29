@@ -17,11 +17,11 @@ Membership in the `docker` group is equivalent to root access. Do this only if y
 
 ## Install
 
+You need `git`. Check that `docker ps` works without `sudo`, then run:
+
 ```bash
 git clone https://github.com/Imprint2628/docker-toggle-plasmoid.git docker-toggle
 ```
-
-While the repository is private, clone over SSH instead: `git@github.com:Imprint2628/docker-toggle-plasmoid.git`.
 
 ```bash
 kpackagetool6 -t Plasma/Applet -i docker-toggle/dockertoggle
@@ -72,6 +72,10 @@ QT_QPA_PLATFORM=offscreen /usr/lib/qt6/bin/qmltestrunner -input tst_docker.qml
 ```bash
 docker rm -f dockertoggle-selftest
 ```
+
+## License
+
+The code is released into the public domain under [the Unlicense](LICENSE). This does not cover the Docker logo.
 
 ## Trademark
 
